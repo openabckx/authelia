@@ -2,6 +2,20 @@
 
 ## [unreleased]
 
+### Single customization guide and email molde (#34)
+
+- Document the six deployed notification files at `abckx-v4.39.28-5`, their
+  triggers, override loading, image/runtime split and first-login instructions.
+  Explicitly distinguish that deployed ref from #31's newer SMTP subject hook.
+- Add an opt-in neutral HTML/TXT base pair and offline brand-token expander.
+  Generate a complete external template directory and mount/select it at runtime;
+  no image rebuild, default-template change or core patch is required to use it
+  with an existing branding-capable image. The current Dockerfile does not install
+  the helper/bases automatically. The generator never overwrites an existing path.
+- Rollback: restore the previous template directory/path and restart. Sent mail
+  cannot be recalled. Real inbox rendering, spam placement, production rollout
+  and rollback duration: NOT MEASURED.
+
 ### Complete PT-BR security email copy (#27)
 
 - Rebuild to receive the six template overlays with translated runtime titles,

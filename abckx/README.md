@@ -6,6 +6,11 @@ reuse the upstream application binary. The stages and hardening flags follow
 upstream `Dockerfile.dev` and `cmd/authelia-scripts/cmd/build.go`, without dev tags
 or coverage instrumentation. Runtime assets still use `server.asset_path`.
 
+## New instance customization
+
+Use the [single customization guide](abckx-customization.md) for the pinned notification
+inventory, image/runtime boundary, reusable email molde and first-login user note.
+
 ## Build and validate
 
 Run from the repository root (the Dockerfile-specific ignore overrides the
