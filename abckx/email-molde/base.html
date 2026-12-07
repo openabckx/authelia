@@ -1,0 +1,36 @@
+{{- $kind := "@@KIND@@" -}}
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>{{ .Title }}</title></head>
+<body style="margin:0;background:#f2f2f2;color:#1a1a1a;font-family:Arial,sans-serif;font-size:16px;line-height:1.5">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center" style="padding:24px 8px">
+<table role="presentation" width="600" cellspacing="0" cellpadding="24" style="width:100%;max-width:600px;background:#fff"><tr><td>
+<header>@@LOGO@@ <strong>@@PRODUCT_NAME@@</strong></header>
+<h1 style="font-size:24px;line-height:1.25;color:@@PRIMARY_COLOR@@">{{ .Title }}</h1>
+<p>Olá{{ with .DisplayName }}, {{ . }}{{ end }}.</p>
+{{ if eq $kind "Event" }}
+<p>Esta notificação informa que {{ .BodyPrefix }} {{ .BodyEvent }} {{ .BodySuffix }}</p>
+<dl>{{ range $key := sortAlpha (keys .Details) }}<dt><strong>{{ $key }}</strong></dt><dd>{{ index $.Details $key }}</dd>{{ end }}</dl>
+<p>Não reconhece esta ação? Altere sua senha e entre em contato com um administrador.</p>
+{{ else }}
+<p>Confirme somente a solicitação que você iniciou em {{ .Domain }}.</p>
+{{ if eq $kind "IdentityVerificationJWT" }}
+<p><a href="{{ .LinkURL }}" style="display:inline-block;padding:16px 24px;border:2px solid @@PRIMARY_COLOR@@;border-radius:4px;color:#1a1a1a;background:#fff">{{ .LinkText }}</a></p>
+<p style="overflow-wrap:anywhere;word-break:break-all">{{ .LinkURL }}</p>
+{{ else }}
+<p>Use este código de uso único na solicitação exibida no navegador:</p>
+<p style="font-family:monospace;font-size:30px;font-weight:bold;letter-spacing:4px">{{ .OneTimeCode }}</p>
+{{ end }}
+<p>Se a validade expirou, volte ao portal e faça uma nova solicitação.</p>
+<p>Não esperava este e-mail? Pode ignorar. Se suspeitar de acesso indevido, revogue esta solicitação, altere sua senha e contate um administrador.</p>
+<p><a href="{{ .RevocationLinkURL }}" style="color:#1a1a1a">{{ .RevocationLinkText }}</a></p>
+{{ end }}
+<p><strong>Não compartilhe esta notificação nem seu conteúdo com ninguém.</strong> Nunca compartilhe sua senha.</p>
+<p>Ação originada do endereço IP {{ .RemoteIP }}.</p>
+<footer style="font-size:14px;color:#4b4b4b">
+<p>@@PRODUCT_NAME@@ · Mensagem automática. Não responda a este e-mail.</p>
+{{ $brand := branding }}{{ if ne $brand.Text nil }}{{ if $brand.Visible }}<p>{{ if $brand.URL }}<a href="{{ $brand.URL }}" style="color:#1a1a1a">{{ $brand.Text }}</a>{{ else }}{{ $brand.Text }}{{ end }}</p>{{ end }}{{ else }}<p><a href="@@FOOTER_URL@@" style="color:#1a1a1a">@@PRODUCT_NAME@@</a></p>{{ end }}
+</footer>
+</td></tr></table>
+</td></tr></table>
+</body></html>

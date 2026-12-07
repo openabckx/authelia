@@ -1,0 +1,29 @@
+{{- $kind := "@@KIND@@" -}}
+@@PRODUCT_NAME@@
+
+{{ .Title }}
+
+Olá{{ with .DisplayName }}, {{ . }}{{ end }}.
+
+{{ if eq $kind "Event" }}Esta notificação informa que {{ .BodyPrefix }} {{ .BodyEvent }} {{ .BodySuffix }}
+
+{{ range $key := sortAlpha (keys .Details) }}{{ $key }}: {{ index $.Details $key }}
+{{ end }}
+Não reconhece esta ação? Altere sua senha e entre em contato com um administrador.
+{{ else }}Confirme somente a solicitação que você iniciou em {{ .Domain }}.
+
+{{ if eq $kind "IdentityVerificationJWT" }}{{ .LinkText }}: {{ .LinkURL }}
+{{ else }}Use este código de uso único na solicitação exibida no navegador:
+{{ .OneTimeCode }}
+{{ end }}
+Se a validade expirou, volte ao portal e faça uma nova solicitação.
+
+Não esperava este e-mail? Pode ignorar. Se suspeitar de acesso indevido, revogue esta solicitação, altere sua senha e contate um administrador.
+{{ .RevocationLinkText }}: {{ .RevocationLinkURL }}
+{{ end }}
+Não compartilhe esta notificação nem seu conteúdo com ninguém. Nunca compartilhe sua senha.
+Ação originada do endereço IP {{ .RemoteIP }}.
+
+@@PRODUCT_NAME@@ · Mensagem automática. Não responda a este e-mail.
+
+{{ $brand := branding }}{{ if ne $brand.Text nil }}{{ if $brand.Visible }}{{ $brand.Text }}{{ with $brand.URL }} {{ . }}{{ end }}{{ end }}{{ else }}@@PRODUCT_NAME@@ @@FOOTER_URL@@{{ end }}
