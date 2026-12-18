@@ -261,4 +261,12 @@ For local worktrees whose basename is not `authelia`, set
 CI already checks out into `authelia`, so needs no override. Stop the local
 runtime probe before Go units: `TestAddressOutputValues` binds port 9091 and
 panics after a failed bind when the smoke binary still owns that port.
+
+Keep both `TMPDIR` and `GOTMPDIR` short enough for the Unix socket tests: Go can
+propagate `GOTMPDIR` to test processes. A deeply nested work directory causes
+`TestAddress_UnixDomainSocket` to fail with `bind: invalid argument`. Keep JSON
+stdout separate from stderr so module-download notices do not corrupt the ratchet
+input. Browser probes must use the configured cookie origin and forward its exact
+host/protocol to loopback; direct IP access can return 403 from `/api/state`.
+See [the #36 validation report](abckx-validation-36.md) for measured commands and evidence.
 Rollback: revert the #18 workflow change; no runtime/image configuration changes.

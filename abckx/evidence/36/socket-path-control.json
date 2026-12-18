@@ -1,0 +1,12 @@
+[
+  {
+    "path_bytes": 121,
+    "root": "/opt/data/profiles/authelia/cache/scratch/issue36-repaired-9336a3qt",
+    "result": "AF_UNIX path too long"
+  },
+  {
+    "path_bytes": 95,
+    "root": "/opt/data/profiles/authelia/cache/scratch",
+    "result": "PASS"
+  }
+]

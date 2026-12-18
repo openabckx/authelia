@@ -2,6 +2,14 @@
 
 ## [unreleased]
 
+### Customization validation completed (#36)
+
+- Record full merged-#34 Go/web regression, binary build and local runtime/template
+  browser evidence. The Go gate accepts only the existing six upstream failures.
+- Document short Go temporary paths and configured-origin browser probes to avoid
+  false harness failures. No image rebuild, configuration or runtime change.
+- Real inbox compatibility, spam placement and production rollout remain NOT MEASURED.
+
 ### Single customization guide and email molde (#34)
 
 - Document the six deployed notification files at `abckx-v4.39.28-5`, their
