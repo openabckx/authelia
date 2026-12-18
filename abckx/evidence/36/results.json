@@ -1,0 +1,213 @@
+{
+  "revision": "7e800a29958d9ba4afa9e9e72a35252f3dec3189",
+  "go": {
+    "test_subtest_actions": {
+      "pass": 12124,
+      "skip": 11,
+      "fail": 8
+    },
+    "package_actions": {
+      "pass": 36,
+      "fail": 1
+    },
+    "packages_expected": 37,
+    "packages_completed": 37,
+    "missing_packages": [],
+    "failures": [
+      "github.com/authelia/authelia/v4/internal/model/TestNewOAuth2DeviceCodeSessionFromRequest/ShouldHandleValueTypes",
+      "github.com/authelia/authelia/v4/internal/model/TestNewOAuth2DeviceCodeSessionFromRequest/ShouldHandleValueTypesEmptyRequestedScopes",
+      "github.com/authelia/authelia/v4/internal/model/TestNewOAuth2DeviceCodeSessionFromRequest",
+      "github.com/authelia/authelia/v4/internal/model/TestWebAuthnCredential/ShouldUpdate",
+      "github.com/authelia/authelia/v4/internal/model/TestWebAuthnCredential/ShouldUpdateFIDOU2F",
+      "github.com/authelia/authelia/v4/internal/model/TestWebAuthnCredential/ShouldNotUpdateExistingRPID",
+      "github.com/authelia/authelia/v4/internal/model/TestWebAuthnCredential/ShouldUpdateCloneWarning",
+      "github.com/authelia/authelia/v4/internal/model/TestWebAuthnCredential"
+    ],
+    "non_json_lines": []
+  },
+  "go_command": {
+    "command": [
+      "go",
+      "test",
+      "-p",
+      "2",
+      "-timeout",
+      "1800s",
+      "-coverprofile=/opt/data/profiles/authelia/home/evidence/36/repaired-run/short-path-coverage.txt",
+      "-covermode=atomic",
+      "-race",
+      "-json",
+      "-count=1",
+      "github.com/authelia/authelia/v4/abckx",
+      "github.com/authelia/authelia/v4/cmd/authelia",
+      "github.com/authelia/authelia/v4/cmd/authelia-gen",
+      "github.com/authelia/authelia/v4/cmd/authelia-scripts",
+      "github.com/authelia/authelia/v4/cmd/authelia-scripts/cmd",
+      "github.com/authelia/authelia/v4/experimental/embed",
+      "github.com/authelia/authelia/v4/experimental/embed/provider",
+      "github.com/authelia/authelia/v4/internal/authentication",
+      "github.com/authelia/authelia/v4/internal/authorization",
+      "github.com/authelia/authelia/v4/internal/clock",
+      "github.com/authelia/authelia/v4/internal/commands",
+      "github.com/authelia/authelia/v4/internal/configuration",
+      "github.com/authelia/authelia/v4/internal/configuration/schema",
+      "github.com/authelia/authelia/v4/internal/configuration/validator",
+      "github.com/authelia/authelia/v4/internal/duo",
+      "github.com/authelia/authelia/v4/internal/expression",
+      "github.com/authelia/authelia/v4/internal/handlers",
+      "github.com/authelia/authelia/v4/internal/logging",
+      "github.com/authelia/authelia/v4/internal/metrics",
+      "github.com/authelia/authelia/v4/internal/middlewares",
+      "github.com/authelia/authelia/v4/internal/mocks",
+      "github.com/authelia/authelia/v4/internal/model",
+      "github.com/authelia/authelia/v4/internal/notification",
+      "github.com/authelia/authelia/v4/internal/ntp",
+      "github.com/authelia/authelia/v4/internal/oidc",
+      "github.com/authelia/authelia/v4/internal/oidc/conformance",
+      "github.com/authelia/authelia/v4/internal/random",
+      "github.com/authelia/authelia/v4/internal/regulation",
+      "github.com/authelia/authelia/v4/internal/server",
+      "github.com/authelia/authelia/v4/internal/service",
+      "github.com/authelia/authelia/v4/internal/session",
+      "github.com/authelia/authelia/v4/internal/session/memory",
+      "github.com/authelia/authelia/v4/internal/storage",
+      "github.com/authelia/authelia/v4/internal/templates",
+      "github.com/authelia/authelia/v4/internal/totp",
+      "github.com/authelia/authelia/v4/internal/utils",
+      "github.com/authelia/authelia/v4/internal/webauthn"
+    ],
+    "cwd": "/opt/data/profiles/authelia/workspace/wt-36",
+    "TMPDIR": "/opt/data/profiles/authelia/cache/scratch",
+    "GOTMPDIR": "/opt/data/profiles/authelia/cache/scratch",
+    "start_utc": "2026-12-18T19:30:21.283147+00:00",
+    "status": 1,
+    "end_utc": "2026-12-18T19:33:11.859453+00:00"
+  },
+  "go_gate": "Go result gate passed: only exact known upstream failures; no stale entries.",
+  "web": [
+    " Test Files  166 passed (166)",
+    "      Tests  1593 passed (1593)",
+    "   Duration  376.24s (environment 39%, setup 20%, tests 19%, import 19%, transform 1%, worker 1%)"
+  ],
+  "python": [
+    "----------------------------------------------------------------------",
+    "Ran 50 tests in 32.672s",
+    "",
+    "OK"
+  ],
+  "runtime": {
+    "revision": "7e800a29958d9ba4afa9e9e72a35252f3dec3189",
+    "command": [
+      "/opt/data/profiles/authelia/home/evidence/36/repaired-run/authelia",
+      "--config",
+      "/opt/data/profiles/authelia/home/authelia-test/configuration.yml"
+    ],
+    "binary_sha256": "785dc9608c0452a19191c6c92d0582b793e6a2064e6c9ba17c0532e10a1a8173",
+    "start_utc": "2026-12-18T19:33:16.956281+00:00",
+    "template_file_count": 6,
+    "health_status": 200,
+    "portal_status": 200,
+    "reset_status": 200,
+    "notification_checks": {
+      "product": true,
+      "warning": true,
+      "default_footer": true,
+      "validation_url": true,
+      "no_template_tokens": true,
+      "not_fork_default": true
+    },
+    "browser_status": 0,
+    "result": "PASS",
+    "server_stopped": true,
+    "end_utc": "2026-12-18T19:33:56.584923+00:00"
+  },
+  "browser": [
+    {
+      "name": "Event",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "Event",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "name": "IdentityVerificationJWT",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "IdentityVerificationJWT",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "name": "IdentityVerificationOTC",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "name": "IdentityVerificationOTC",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "name": "runtime-login",
+      "mode": "direct",
+      "width": 390,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "AxiosError: Request failed with status code 403\n    at In (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:4:11009)\n    at XMLHttpRequest.b (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:4:20292)\n    at Q.request (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:13:2577)\n    at async c (https://127.0.0.1:9091/static/js/Client.CQ7l8QmK.js:1:845)\n    at async https://127.0.0.1:9091/static/js/RemoteCall.BTVzqxHB.js:1:261"
+      ],
+      "failedRequests": [],
+      "badResponses": [
+        {
+          "url": "https://127.0.0.1:9091/api/state",
+          "status": 403
+        }
+      ],
+      "status": 200,
+      "result": "FAIL"
+    },
+    {
+      "name": "runtime-login",
+      "mode": "direct",
+      "width": 1024,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "AxiosError: Request failed with status code 403\n    at In (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:4:11009)\n    at XMLHttpRequest.b (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:4:20292)\n    at Q.request (https://127.0.0.1:9091/static/js/axios.DFolfR7g.js:13:2577)\n    at async c (https://127.0.0.1:9091/static/js/Client.CQ7l8QmK.js:1:845)\n    at async https://127.0.0.1:9091/static/js/RemoteCall.BTVzqxHB.js:1:261"
+      ],
+      "failedRequests": [],
+      "badResponses": [
+        {
+          "url": "https://127.0.0.1:9091/api/state",
+          "status": 403
+        }
+      ],
+      "status": 200,
+      "result": "FAIL"
+    },
+    {
+      "name": "runtime-login",
+      "mode": "configured-origin",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "status": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "runtime-login",
+      "mode": "configured-origin",
+      "width": 1024,
+      "errors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "status": 200,
+      "result": "PASS"
+    }
+  ],
+  "screenshot_count": 8
+}

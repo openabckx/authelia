@@ -1,0 +1,8 @@
+  File: /opt/data/profiles/authelia/cache/scratch/issue36-repaired-9336a3qt
+  Size: 4096      	Blocks: 8          IO Block: 4096   directory
+Device: 8,1	Inode: 1884506     Links: 2
+Access: (0700/drwx------)  Uid: (10000/  hermes)   Gid: (10000/  hermes)
+Access: 2026-12-18 19:09:49.593387658 +0000
+Modify: 2026-12-18 19:09:49.593387658 +0000
+Change: 2026-12-18 19:09:49.593387658 +0000
+ Birth: 2026-12-18 19:09:49.593387658 +0000
